@@ -1,4 +1,5 @@
 import React from 'react';
+import heroImg from '../assets/images/meta_hero_feira_residence_1786458987093.jpg';
 
 interface HeroProps {
   onOpenWhatsAppWithContext?: (message: string) => void;
@@ -13,7 +14,7 @@ export const Hero: React.FC<HeroProps> = () => {
       {/* Background Image with Light Overlay Gradient */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/src/assets/images/meta_hero_feira_residence_1786458987093.jpg"
+          src={heroImg}
           alt="Meta Imobiliária Feira de Santana"
           referrerPolicy="no-referrer"
           className="w-full h-full object-cover object-center opacity-35"

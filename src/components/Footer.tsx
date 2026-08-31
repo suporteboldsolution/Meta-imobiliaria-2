@@ -21,7 +21,7 @@ export const Footer: React.FC<FooterProps> = ({
           <div className="lg:col-span-5 space-y-4">
             <a href="#hero" className="inline-block">
               <img 
-                src="/logo_meta_so_logo (2).png" 
+                src="/logo.png" 
                 alt="Meta Imobiliária" 
                 className="h-14 sm:h-16 w-auto object-contain" 
               />

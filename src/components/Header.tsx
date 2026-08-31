@@ -29,7 +29,7 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Logo */}
           <a href="#hero" className="flex items-center group">
             <img 
-              src="/logo_meta_so_logo (2).png" 
+              src="/logo.png" 
               alt="Meta Imobiliária" 
               className="h-14 sm:h-16 w-auto object-contain group-hover:scale-105 transition-transform" 
             />

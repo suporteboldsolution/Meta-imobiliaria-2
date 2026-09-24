@@ -65,8 +65,8 @@ export const ServicesSection: React.FC<ServicesSectionProps> = ({
         {/* Services 4-Column Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
           {SERVICES.map((service) => {
-            const isHighlightBorder = service.id === 'aluguel';
-            const isBlueTitle = service.id === 'aluguel';
+            const isHighlightBorder = service.id === 'divulgue-aqui';
+            const isBlueTitle = service.id === 'divulgue-aqui';
             const isSolidButton = service.id === 'divulgue-aqui';
 
             return (
